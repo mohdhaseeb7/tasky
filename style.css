@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+button {
+    border: none;
+}
+
+body {
+    background-color: rgb(30, 29, 29);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#logo {
+    padding: 20px;
+}
+
+#container {
+    background-color: rgb(50, 49, 49);
+    color: white;
+    display: flex;
+    text-align: center;
+    border-radius: 8px;
+    /* align-items: center; */
+    margin: 85px;
+    padding: 30px;
+    min-height: auto;
+    flex-direction: column;
+}
+
+#input-row {
+    margin: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#input-box {
+    height: 35px;
+    width: 250px;
+    padding-inline: 10px;
+    border-radius: 4px;
+    outline: none;
+    border: none;
+}
+
+#add-task-btn {
+    background-color: rgb(173, 8, 173);
+    color: white;
+    padding-inline: 20px;
+    height: 40px;
+    border-radius: 4px;
+}
+
+#add-task-btn:hover {
+    background-color: rgb(118, 4, 118);
+}
+
+li {
+    padding-inline: 5px;
+    display: flex;
+    /* width: 300px; */
+    justify-content: space-between;
+
+}
+
+li p {
+    margin: 10px;
+    padding: 5px;
+    padding-inline: 10px;
+    background-color: rgb(93, 92, 92);
+    width: 360px;
+    height: 30px;
+    text-align: start;
+    border-radius: 4px;
+    /* display: flex; */
+}
+
+li p:hover {
+    background-color: rgb(71, 70, 70);
+}
+
+#task-container {
+    background-color: rgb(46, 43, 43);
+    height: 350px;
+    width: 500px;
+    border-radius: 5px;
+}
+
+li button {
+    margin: 10px;
+    background-color: red;
+    color: white;
+    width: 80px;
+    height: 40px;
+    border-radius: 4px;
+}
+
+li button:hover {
+    background-color: rgb(189, 0, 0);
+}
+
+#tasks-lists {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+}
+
+.completed {
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: row;
+}
+
+.completed p{
+    text-decoration: line-through;
+}
